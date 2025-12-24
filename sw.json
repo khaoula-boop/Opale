@@ -1,0 +1,25 @@
+{
+	"cachesZip": [
+		{
+			"path": "caches/core.zip",
+			"checksum": "b2019740715f3e9dfc6f38c51c619093",
+			"size": 774329
+		},
+		{
+			"path": "caches/skin.zip",
+			"checksum": "f43883868457c64207639ceb3bdef744",
+			"size": 248845
+		},
+		{
+			"path": "caches/libs.zip",
+			"checksum": "65b7ceb4c606bb28813c874619ff17bc",
+			"size": 1288460
+		},
+		{
+			"path": "caches/res.zip",
+			"checksum": "55c361ca1fb59cec8e43af1c3a2c1089",
+			"size": 5229547
+		}
+	],
+	"appSizeAlertThreshold": 52428800
+}

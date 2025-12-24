@@ -1,0 +1,15 @@
+{
+	"short_name": "Fondements des Sciences de l'Éducation",
+	"name": "Fondements des Sciences de l'Éducation",
+	"icons": [
+		{
+		"src": "skin/img/favicon.png",
+		"type": "image/png",
+		"sizes": "192x192"
+		}
+	],
+	"start_url": "co/module_02.html",
+	"display": "standalone",
+	"background_color": "#FFFFFF",
+	"theme_color": "#257fb6"
+}
